@@ -1,0 +1,1306 @@
+[
+  {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=https://allshorts.net&sz=256",
+    "fileHash": "sha256-5cab73c49077e3e28ce4ca782ccc8090a5139db5b817c2047730bb9be7d339e0",
+    "apiVersion": 1,
+    "repositoryUrl": "https://gitlab.iplusus.com/sodium/lunos",
+    "fileSize": 132263,
+    "status": 1,
+    "language": "vi",
+    "authors": [
+      "Sodium",
+      "qnhouu"
+    ],
+    "tvTypes": [
+      "TvSeries",
+      "Movie"
+    ],
+    "version": 16,
+    "internalName": "AllShorts",
+    "url": "https://gitlab.iplusus.com/sodium/lunos/raw/branch/movie/AllShorts.cs3",
+    "name": "AllShorts"
+  },
+  {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=https://Anikototv.to&sz=256",
+    "fileHash": "sha256-9c03264245bb93ab9f2f5427aac6397dcf453b73cbea4e70b0542b58a58de7b6",
+    "apiVersion": 1,
+    "repositoryUrl": "https://gitlab.iplusus.com/sodium/lunos",
+    "fileSize": 72805,
+    "status": 1,
+    "language": "en",
+    "authors": [
+      "Sodium",
+      "qnhouu"
+    ],
+    "tvTypes": [
+      "Anime",
+      "Movie",
+      "OVA"
+    ],
+    "version": 13,
+    "internalName": "Anikoto",
+    "url": "https://gitlab.iplusus.com/sodium/lunos/raw/branch/movie/Anikoto.cs3",
+    "name": "Anikoto"
+  },
+  {
+    "iconUrl": "https://icons.duckduckgo.com/ip3/Anime47.best.ico",
+    "fileHash": "sha256-1b9ecad4e9ffc6ddc8f1aa163d62acca50049c07c33acd1e3f6c13b876daea58",
+    "apiVersion": 1,
+    "repositoryUrl": "https://gitlab.iplusus.com/sodium/lunos",
+    "fileSize": 83024,
+    "status": 1,
+    "language": "vi",
+    "authors": [
+      "Sodium",
+      "qnhouu"
+    ],
+    "tvTypes": [
+      "Anime"
+    ],
+    "version": 21,
+    "internalName": "Anime47",
+    "url": "https://gitlab.iplusus.com/sodium/lunos/raw/branch/movie/Anime47.cs3",
+    "name": "Anime47"
+  },
+  {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=https://animehay.tv&sz=256",
+    "fileHash": "sha256-b299cf9a9f3b083f972c646c48493c7c6e53913f25a19a208ea0a8bfebb33439",
+    "apiVersion": 1,
+    "repositoryUrl": "https://gitlab.iplusus.com/sodium/lunos",
+    "fileSize": 67208,
+    "status": 1,
+    "language": "vi",
+    "authors": [
+      "Sodium",
+      "qnhouu"
+    ],
+    "tvTypes": [
+      "AnimeMovie",
+      "Anime",
+      "OVA"
+    ],
+    "version": 22,
+    "internalName": "Animehay",
+    "url": "https://gitlab.iplusus.com/sodium/lunos/raw/branch/movie/Animehay.cs3",
+    "name": "Animehay"
+  },
+  {
+    "iconUrl": "https://animesub.site/Theme_Anime/img/favicon-32x32.png",
+    "fileHash": "sha256-05c69f779439d43e12b552098342701abd88bbb788726bf0a6b0330ff8614414",
+    "apiVersion": 1,
+    "repositoryUrl": "https://gitlab.iplusus.com/sodium/lunos",
+    "fileSize": 75326,
+    "status": 1,
+    "language": "vi",
+    "authors": [
+      "Sodium",
+      "qnhouu"
+    ],
+    "tvTypes": [
+      "AnimeMovie",
+      "Anime",
+      "OVA",
+      "Cartoons",
+      "TvSeries"
+    ],
+    "version": 18,
+    "internalName": "Animet",
+    "url": "https://gitlab.iplusus.com/sodium/lunos/raw/branch/movie/Animet.cs3",
+    "name": "Animet"
+  },
+  {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=https://animevietsub.vc&sz=256",
+    "fileHash": "sha256-681b4a36d5ab3789f61821d59bc5156279a039f866f640c595e36faa6b528c5c",
+    "apiVersion": 1,
+    "repositoryUrl": "https://gitlab.iplusus.com/sodium/lunos",
+    "fileSize": 119634,
+    "status": 1,
+    "language": "vi",
+    "authors": [
+      "Sodium",
+      "qnhouu"
+    ],
+    "tvTypes": [
+      "Anime",
+      "Cartoon",
+      "Movie"
+    ],
+    "version": 61,
+    "internalName": "Animevietsub",
+    "url": "https://gitlab.iplusus.com/sodium/lunos/raw/branch/movie/Animevietsub.cs3",
+    "name": "Animevietsub"
+  },
+  {
+    "iconUrl": "https://icons.duckduckgo.com/ip3/animex.one.ico",
+    "fileHash": "sha256-89e67ceda078b2139f9d83c27d95b36006fe742711a68138d5458ea50efa09de",
+    "apiVersion": 1,
+    "repositoryUrl": "https://gitlab.iplusus.com/sodium/lunos",
+    "fileSize": 71300,
+    "status": 1,
+    "language": "en",
+    "authors": [
+      "Sodium",
+      "qnhouu"
+    ],
+    "tvTypes": [
+      "Anime"
+    ],
+    "version": 10,
+    "internalName": "AnimeX",
+    "url": "https://gitlab.iplusus.com/sodium/lunos/raw/branch/movie/AnimeX.cs3",
+    "name": "AnimeX"
+  },
+  {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=https://anyshort.net&sz=256",
+    "fileHash": "sha256-408c71a9f508a7051ff704995cdc02037dc7a6405e5f200178ef28dfe42e677e",
+    "apiVersion": 1,
+    "repositoryUrl": "https://gitlab.iplusus.com/sodium/lunos",
+    "fileSize": 73585,
+    "status": 1,
+    "language": "vi",
+    "authors": [
+      "Sodium",
+      "qnhouu"
+    ],
+    "tvTypes": [
+      "TvSeries",
+      "Movie"
+    ],
+    "version": 5,
+    "internalName": "AnyShort",
+    "url": "https://gitlab.iplusus.com/sodium/lunos/raw/branch/movie/AnyShort.cs3",
+    "name": "AnyShort"
+  },
+  {
+    "iconUrl": "https://www.asu.baby/favicon.ico",
+    "fileHash": "sha256-88fbcf8cf9242776411d987e85db53e26bc43550b21b0e6b5b6f4972bb01a6ff",
+    "apiVersion": 1,
+    "repositoryUrl": "https://gitlab.iplusus.com/sodium/lunos",
+    "fileSize": 77701,
+    "status": 1,
+    "language": "vi",
+    "authors": [
+      "Sodium",
+      "qnhouu"
+    ],
+    "tvTypes": [
+      "Anime",
+      "Cartoon",
+      "AsianDrama"
+    ],
+    "version": 18,
+    "internalName": "ASUPNIMER",
+    "url": "https://gitlab.iplusus.com/sodium/lunos/raw/branch/movie/ASUPNIMER.cs3",
+    "name": "ASUPNIMER"
+  },
+  {
+    "iconUrl": "https://icons.duckduckgo.com/ip3/freetube.com.mx.ico",
+    "fileHash": "sha256-717085e49b5512c2ccc1148c2e77125a1a193f23792ee5b44fbe770b4501f9c1",
+    "apiVersion": 1,
+    "repositoryUrl": "https://gitlab.iplusus.com/sodium/lunos",
+    "fileSize": 62889,
+    "status": 1,
+    "language": "vi",
+    "authors": [
+      "Sodium",
+      "qnhouu"
+    ],
+    "tvTypes": [
+      "Movie",
+      "Anime",
+      "TvSeries"
+    ],
+    "version": 11,
+    "internalName": "BluPhim",
+    "url": "https://gitlab.iplusus.com/sodium/lunos/raw/branch/movie/BluPhim.cs3",
+    "name": "BluPhim"
+  },
+  {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=https://camuoivietsub.com&sz=256",
+    "fileHash": "sha256-0f64f219606f0d3c11471bb197c73a0218cd5396cab0c718e9e46c49099d349f",
+    "apiVersion": 1,
+    "repositoryUrl": "https://gitlab.iplusus.com/sodium/lunos",
+    "fileSize": 69974,
+    "status": 1,
+    "language": "vi",
+    "authors": [
+      "Sodium",
+      "qnhouu"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "AsianDrama"
+    ],
+    "version": 5,
+    "internalName": "CamuoiVietsub",
+    "url": "https://gitlab.iplusus.com/sodium/lunos/raw/branch/movie/CamuoiVietsub.cs3",
+    "name": "CamuoiVietsub"
+  },
+  {
+    "iconUrl": "https://gitlab.iplusus.com/sodium/lunos/raw/branch/asset/ChanChan.png",
+    "fileHash": "sha256-d61f0002dc7a3b7c7ecc2874445367a2dde6891b532ced2dcee5c2ab93a13d4b",
+    "apiVersion": 1,
+    "repositoryUrl": "https://gitlab.iplusus.com/sodium/lunos",
+    "fileSize": 73511,
+    "status": 1,
+    "language": "vi",
+    "authors": [
+      "Sodium",
+      "qnhouu"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "version": 5,
+    "internalName": "ChanChan",
+    "url": "https://gitlab.iplusus.com/sodium/lunos/raw/branch/movie/ChanChan.cs3",
+    "name": "ChanChan"
+  },
+  {
+    "iconUrl": "https://gitlab.iplusus.com/sodium/lunos/raw/branch/asset/ChanChanLuuPhim.png",
+    "fileHash": "sha256-d1f72c4e0b0015eba3ad2ace408c4734f4c4b81a6730e8c0d889be1931b2050c",
+    "apiVersion": 1,
+    "repositoryUrl": "https://gitlab.iplusus.com/sodium/lunos",
+    "fileSize": 73595,
+    "status": 1,
+    "language": "vi",
+    "authors": [
+      "Sodium",
+      "qnhouu"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "version": 4,
+    "internalName": "ChanChanLuuPhim",
+    "url": "https://gitlab.iplusus.com/sodium/lunos/raw/branch/movie/ChanChanLuuPhim.cs3",
+    "name": "ChanChanLuuPhim"
+  },
+  {
+    "iconUrl": "https://chill.phim.city/favicon/favicon-32x32.png",
+    "fileHash": "sha256-abb174502b6d3646b6bc09375c5b516f13045d128f7fc8eaa81437896ea40e07",
+    "apiVersion": 1,
+    "repositoryUrl": "https://gitlab.iplusus.com/sodium/lunos",
+    "fileSize": 74974,
+    "status": 1,
+    "language": "vi",
+    "authors": [
+      "Sodium",
+      "qnhouu"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "version": 9,
+    "internalName": "ChillPhimCity",
+    "url": "https://gitlab.iplusus.com/sodium/lunos/raw/branch/movie/ChillPhimCity.cs3",
+    "name": "ChillPhimCity"
+  },
+  {
+    "iconUrl": "https://gitlab.iplusus.com/sodium/lunos/raw/branch/asset/chophim.png",
+    "fileHash": "sha256-62d6128d00064adbb6490014250c74707198a0b31df2ce9aaafcd2e9438f4cbe",
+    "apiVersion": 1,
+    "repositoryUrl": "https://gitlab.iplusus.com/sodium/lunos",
+    "fileSize": 73867,
+    "status": 1,
+    "language": "vi",
+    "authors": [
+      "Sodium",
+      "qnhouu"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime"
+    ],
+    "version": 2,
+    "internalName": "Chophim",
+    "url": "https://gitlab.iplusus.com/sodium/lunos/raw/branch/movie/Chophim.cs3",
+    "name": "Chophim"
+  },
+  {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=https://clbphimxua.com&sz=256",
+    "fileHash": "sha256-196f17763ea634ad6f89a5ee9a6d697f6abc4ecd30fb9a3237d987b8f3255bb8",
+    "apiVersion": 1,
+    "repositoryUrl": "https://gitlab.iplusus.com/sodium/lunos",
+    "fileSize": 61233,
+    "status": 1,
+    "language": "vi",
+    "authors": [
+      "Sodium",
+      "qnhouu"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "AsianDrama"
+    ],
+    "version": 9,
+    "internalName": "CLBPhimXua",
+    "url": "https://gitlab.iplusus.com/sodium/lunos/raw/branch/movie/CLBPhimXua.cs3",
+    "name": "CLBPhimXua"
+  },
+  {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=https://www.coigiday.xyz&sz=256",
+    "fileHash": "sha256-f161e3b748efabae992373406bcc75e48ca1d073fea7946e1f3078f58d3ec885",
+    "apiVersion": 1,
+    "repositoryUrl": "https://gitlab.iplusus.com/sodium/lunos",
+    "fileSize": 81744,
+    "status": 1,
+    "language": "vi",
+    "authors": [
+      "Sodium",
+      "qnhouu"
+    ],
+    "tvTypes": [
+      "TvSeries",
+      "Movie"
+    ],
+    "version": 6,
+    "internalName": "CoigiDay",
+    "url": "https://gitlab.iplusus.com/sodium/lunos/raw/branch/movie/CoigiDay.cs3",
+    "name": "CoigiDay"
+  },
+  {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=https://danet.vn&sz=256",
+    "fileHash": "sha256-8d15b650f588d9e07b5a243a7c5354344d8cc9005c9be7c98e35dbd9e19bdff2",
+    "apiVersion": 1,
+    "repositoryUrl": "https://gitlab.iplusus.com/sodium/lunos",
+    "fileSize": 62717,
+    "status": 1,
+    "language": "vi",
+    "authors": [
+      "Sodium",
+      "qnhouu"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "version": 2,
+    "internalName": "Danet",
+    "url": "https://gitlab.iplusus.com/sodium/lunos/raw/branch/movie/Danet.cs3",
+    "name": "Danet"
+  },
+  {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=https://dhmedia.top&sz=256",
+    "fileHash": "sha256-3e59147ef2f414785b6c712832e4bc2966eb73d4913afd7c4603bf3ff25b73d7",
+    "apiVersion": 1,
+    "repositoryUrl": "https://gitlab.iplusus.com/sodium/lunos",
+    "fileSize": 71954,
+    "status": 1,
+    "language": "vi",
+    "authors": [
+      "Sodium",
+      "qnhouu"
+    ],
+    "tvTypes": [
+      "TvSeries",
+      "Movie"
+    ],
+    "version": 8,
+    "internalName": "DHMedia",
+    "url": "https://gitlab.iplusus.com/sodium/lunos/raw/branch/movie/DHMedia.cs3",
+    "name": "DHMedia"
+  },
+  {
+    "iconUrl": "https://gitlab.iplusus.com/sodium/lunos/raw/branch/asset/Dramaora.png",
+    "fileHash": "sha256-588d70cb790849210f5e809cd3b9beaf7ed007f7c6a748e6f0e180c5acd57131",
+    "apiVersion": 1,
+    "repositoryUrl": "https://gitlab.iplusus.com/sodium/lunos",
+    "fileSize": 64089,
+    "status": 1,
+    "language": "vi",
+    "authors": [
+      "Sodium",
+      "qnhouu"
+    ],
+    "tvTypes": [
+      "TvSeries",
+      "Movie"
+    ],
+    "version": 7,
+    "internalName": "Dramaora",
+    "url": "https://gitlab.iplusus.com/sodium/lunos/raw/branch/movie/Dramaora.cs3",
+    "name": "Dramaora"
+  },
+  {
+    "iconUrl": "https://icons.duckduckgo.com/ip3/fsharetv.com.ico",
+    "fileHash": "sha256-d4542f4d86d8deed54fb1e123a44530f073660921e74e14f88a3930620079183",
+    "apiVersion": 1,
+    "repositoryUrl": "https://gitlab.iplusus.com/sodium/lunos",
+    "fileSize": 68902,
+    "status": 1,
+    "language": "vi",
+    "authors": [
+      "Sodium",
+      "qnhouu"
+    ],
+    "tvTypes": [
+      "Movie"
+    ],
+    "version": 6,
+    "internalName": "FshareTV",
+    "url": "https://gitlab.iplusus.com/sodium/lunos/raw/branch/movie/FshareTV.cs3",
+    "name": "FshareTV"
+  },
+  {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=https://gamomephim.com&sz=256",
+    "fileHash": "sha256-a737d36dd621cc7a9822e511c7504d72a747645f5b01116b92b10dbf3ef40765",
+    "apiVersion": 1,
+    "repositoryUrl": "https://gitlab.iplusus.com/sodium/lunos",
+    "fileSize": 58339,
+    "status": 1,
+    "language": "vi",
+    "authors": [
+      "Sodium",
+      "qnhouu"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "AsianDrama"
+    ],
+    "version": 5,
+    "internalName": "GamomePhim",
+    "url": "https://gitlab.iplusus.com/sodium/lunos/raw/branch/movie/GamomePhim.cs3",
+    "name": "GamomePhim"
+  },
+  {
+    "iconUrl": "https://hdvnn.xyz/assets/favico.png",
+    "fileHash": "sha256-b3899b784581883c4cafdbd1d9b94b0fb851e6c8647bd836c10d7d8bad7373a3",
+    "apiVersion": 1,
+    "repositoryUrl": "https://gitlab.iplusus.com/sodium/lunos",
+    "fileSize": 73133,
+    "status": 1,
+    "language": "vi",
+    "authors": [
+      "Sodium",
+      "qnhouu"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime",
+      "AsianDrama"
+    ],
+    "version": 10,
+    "internalName": "HDVNN",
+    "url": "https://gitlab.iplusus.com/sodium/lunos/raw/branch/movie/HDVNN.cs3",
+    "name": "HDVNN"
+  },
+  {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=https://hhhtq.team&sz=256",
+    "fileHash": "sha256-06e35f382fc876fde21b01f44ab2c53baf5bf387fd6c38cc48b7031c73c6ff0e",
+    "apiVersion": 1,
+    "repositoryUrl": "https://gitlab.iplusus.com/sodium/lunos",
+    "fileSize": 89005,
+    "status": 1,
+    "language": "vi",
+    "authors": [
+      "Sodium",
+      "qnhouu"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime",
+      "Cartoon"
+    ],
+    "version": 1,
+    "internalName": "HHHTQ",
+    "url": "https://gitlab.iplusus.com/sodium/lunos/raw/branch/movie/HHHTQ.cs3",
+    "name": "HHHTQ"
+  },
+  {
+    "iconUrl": "https://gitlab.iplusus.com/sodium/lunos/raw/branch/asset/HHPanda.png",
+    "fileHash": "sha256-f738e32dd7d3a62582346dd527ea9ccc764871dbe9c4f1a524fc364c5595d92b",
+    "apiVersion": 1,
+    "repositoryUrl": "https://gitlab.iplusus.com/sodium/lunos",
+    "fileSize": 81744,
+    "status": 1,
+    "language": "vi",
+    "authors": [
+      "Sodium",
+      "qnhouu"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "version": 9,
+    "internalName": "HHPanda",
+    "url": "https://gitlab.iplusus.com/sodium/lunos/raw/branch/movie/HHPanda.cs3",
+    "name": "HHPanda"
+  },
+  {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=https://hoathinh3d.ad&sz=256",
+    "fileHash": "sha256-3999d2d928f86614ad5b0cb30979015f175aec9fe80186da02968d1c51124b9c",
+    "apiVersion": 1,
+    "repositoryUrl": "https://gitlab.iplusus.com/sodium/lunos",
+    "fileSize": 76174,
+    "status": 1,
+    "language": "vi",
+    "authors": [
+      "Sodium",
+      "qnhouu"
+    ],
+    "tvTypes": [
+      "Cartoon"
+    ],
+    "version": 11,
+    "internalName": "HoatHinh3D",
+    "url": "https://gitlab.iplusus.com/sodium/lunos/raw/branch/movie/HoatHinh3D.cs3",
+    "name": "HoatHinh3D"
+  },
+  {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=rophim.net&sz=256",
+    "fileHash": "sha256-fb485a8e8eeaa5d485f9c8eb5a906ef613ff29e0799dbe2d802e3c4c289d452f",
+    "apiVersion": 1,
+    "repositoryUrl": "https://gitlab.iplusus.com/sodium/lunos",
+    "fileSize": 60324,
+    "status": 1,
+    "language": "vi",
+    "authors": [
+      "Sodium",
+      "qnhouu"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "AsianDrama",
+      "Anime",
+      "Cartoon"
+    ],
+    "version": 8,
+    "internalName": "KhoPhim",
+    "url": "https://gitlab.iplusus.com/sodium/lunos/raw/branch/movie/KhoPhim.cs3",
+    "name": "KhoPhim"
+  },
+  {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=https://kkphim.com&sz=256",
+    "fileHash": "sha256-5f5a6be42dc44e2f8f29483c89b260257944500e184c86f2f8354346d2bbe015",
+    "apiVersion": 1,
+    "repositoryUrl": "https://gitlab.iplusus.com/sodium/lunos",
+    "fileSize": 76407,
+    "status": 1,
+    "language": "vi",
+    "authors": [
+      "Sodium",
+      "qnhouu"
+    ],
+    "tvTypes": [
+      "Movie",
+      "Anime",
+      "TvSeries"
+    ],
+    "version": 25,
+    "internalName": "KKPhim",
+    "url": "https://gitlab.iplusus.com/sodium/lunos/raw/branch/movie/KKPhim.cs3",
+    "name": "KKPhim"
+  },
+  {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=https://langlangson.xyz&sz=256",
+    "fileHash": "sha256-ae0703691dd871460fc694eb8097abbf1ecb726f248afb241aab25a6bb6de3d2",
+    "apiVersion": 1,
+    "repositoryUrl": "https://gitlab.iplusus.com/sodium/lunos",
+    "fileSize": 75381,
+    "status": 1,
+    "language": "vi",
+    "authors": [
+      "Sodium",
+      "qnhouu"
+    ],
+    "tvTypes": [
+      "TvSeries",
+      "Movie"
+    ],
+    "version": 5,
+    "internalName": "LangLangSon",
+    "url": "https://gitlab.iplusus.com/sodium/lunos/raw/branch/movie/LangLangSon.cs3",
+    "name": "LangLangSon"
+  },
+  {
+    "iconUrl": "https://lauphimhay.com/favicon/icon-256.png?v=1",
+    "fileHash": "sha256-d6731f1fa935679f62fa316f00e6c9f6651f0c21bc3c059d1275595d62ced1a3",
+    "apiVersion": 1,
+    "repositoryUrl": "https://gitlab.iplusus.com/sodium/lunos",
+    "fileSize": 85669,
+    "status": 1,
+    "language": "vi",
+    "authors": [
+      "Sodium",
+      "qnhouu"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "AsianDrama",
+      "Anime"
+    ],
+    "version": 12,
+    "internalName": "LauPhimHay",
+    "url": "https://gitlab.iplusus.com/sodium/lunos/raw/branch/movie/LauPhimHay.cs3",
+    "name": "LauPhimHay"
+  },
+  {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=https://www.movy.sx&sz=256",
+    "fileHash": "sha256-10bf511862b2da49fa768f3027cc112465433ab371939fec114a8e8d9dbd4528",
+    "apiVersion": 1,
+    "repositoryUrl": "https://gitlab.iplusus.com/sodium/lunos",
+    "fileSize": 68215,
+    "status": 1,
+    "language": "en",
+    "authors": [
+      "Sodium",
+      "qnhouu"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "version": 4,
+    "internalName": "Movy",
+    "url": "https://gitlab.iplusus.com/sodium/lunos/raw/branch/movie/Movy.cs3",
+    "name": "Movy"
+  },
+  {
+    "iconUrl": "https://icons.duckduckgo.com/ip3/narto-drama.com.ico",
+    "fileHash": "sha256-cbe746360896942848f52b1b93f62fb0e7599ac188562338b3aa1c8ef009bc1d",
+    "apiVersion": 1,
+    "repositoryUrl": "https://gitlab.iplusus.com/sodium/lunos",
+    "fileSize": 82342,
+    "status": 1,
+    "language": "vi",
+    "authors": [
+      "Sodium",
+      "qnhouu"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "version": 13,
+    "internalName": "NartoDrama",
+    "url": "https://gitlab.iplusus.com/sodium/lunos/raw/branch/movie/NartoDrama.cs3",
+    "name": "NartoDrama"
+  },
+  {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=https://netanime.tv&sz=256",
+    "fileHash": "sha256-d5844e1cc673bd83650af75da494d8a75f6b1cbce976bb4f3f1ab09718f03b5d",
+    "apiVersion": 1,
+    "repositoryUrl": "https://gitlab.iplusus.com/sodium/lunos",
+    "fileSize": 75408,
+    "status": 1,
+    "language": "en",
+    "authors": [
+      "recloudstream",
+      "qnhouu"
+    ],
+    "tvTypes": [
+      "Anime",
+      "AnimeMovie",
+      "OVA"
+    ],
+    "version": 1,
+    "internalName": "NetAnime",
+    "url": "https://gitlab.iplusus.com/sodium/lunos/raw/branch/movie/NetAnime.cs3",
+    "name": "NetAnime"
+  },
+  {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=https://netshort.com&sz=256",
+    "fileHash": "sha256-1f9639fa4f82630c10b392fe8bd2b8ce8bf5469ad8c817b32ad1bd50077896c8",
+    "apiVersion": 1,
+    "repositoryUrl": "https://gitlab.iplusus.com/sodium/lunos",
+    "fileSize": 74066,
+    "status": 1,
+    "language": "vi",
+    "authors": [
+      "Sodium",
+      "qnhouu"
+    ],
+    "tvTypes": [
+      "TvSeries",
+      "Movie"
+    ],
+    "version": 6,
+    "internalName": "NetShort",
+    "url": "https://gitlab.iplusus.com/sodium/lunos/raw/branch/movie/NetShort.cs3",
+    "name": "NetShort"
+  },
+  {
+    "iconUrl": "https://phim.nguonc.com/public/images/Logo/logonc.png",
+    "fileHash": "sha256-d7fb6cf24142d27693f216126b41de80daf7651ed6c6a0aaf907cd4bc9c318cc",
+    "apiVersion": 1,
+    "repositoryUrl": "https://gitlab.iplusus.com/sodium/lunos",
+    "fileSize": 86637,
+    "status": 1,
+    "language": "vi",
+    "authors": [
+      "Sodium",
+      "qnhouu"
+    ],
+    "tvTypes": [
+      "Movie",
+      "Anime",
+      "TvSeries"
+    ],
+    "version": 32,
+    "internalName": "NguonC",
+    "url": "https://gitlab.iplusus.com/sodium/lunos/raw/branch/movie/NguonC.cs3",
+    "name": "NguonC"
+  },
+  {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=https://onflix.lat&sz=256",
+    "fileHash": "sha256-83641a670da7d5cff56a4b34cbf234b6d6acf9e79c7d15e369969f748111ee3c",
+    "apiVersion": 1,
+    "repositoryUrl": "https://gitlab.iplusus.com/sodium/lunos",
+    "fileSize": 89519,
+    "status": 1,
+    "language": "vi",
+    "authors": [
+      "Sodium",
+      "qnhouu"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime"
+    ],
+    "version": 16,
+    "internalName": "Onflix",
+    "url": "https://gitlab.iplusus.com/sodium/lunos/raw/branch/movie/Onflix.cs3",
+    "name": "Onflix"
+  },
+  {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=500phim.net&sz=256",
+    "fileHash": "sha256-2943e52ea8fb5200e77726e7dcf68939a1ea15111ea8d7bcc58183d0f9037a22",
+    "apiVersion": 1,
+    "repositoryUrl": "https://gitlab.iplusus.com/sodium/lunos",
+    "fileSize": 72673,
+    "status": 1,
+    "language": "vi",
+    "authors": [
+      "Sodium",
+      "qnhouu"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "AsianDrama"
+    ],
+    "version": 8,
+    "internalName": "Phim500",
+    "url": "https://gitlab.iplusus.com/sodium/lunos/raw/branch/movie/Phim500.cs3",
+    "name": "Phim500"
+  },
+  {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=https://phimbom.us&sz=256",
+    "fileHash": "sha256-d6c8e4f3bd932e42bb751dd35b168973eecda15cfa854bdf35bd70231535fc28",
+    "apiVersion": 1,
+    "repositoryUrl": "https://gitlab.iplusus.com/sodium/lunos",
+    "fileSize": 61721,
+    "status": 1,
+    "language": "vi",
+    "authors": [
+      "Sodium",
+      "qnhouu"
+    ],
+    "tvTypes": [
+      "Movie",
+      "Anime",
+      "TvSeries",
+      "AsianDrama"
+    ],
+    "version": 5,
+    "internalName": "PhimBom",
+    "url": "https://gitlab.iplusus.com/sodium/lunos/raw/branch/movie/PhimBom.cs3",
+    "name": "PhimBom"
+  },
+  {
+    "iconUrl": "https://www.1phim22.com/favicon.ico",
+    "fileHash": "sha256-e7184e414caf3c4a2345b87da7c32c7e06091d058046672b8e5c2399b6e6964f",
+    "apiVersion": 1,
+    "repositoryUrl": "https://gitlab.iplusus.com/sodium/lunos",
+    "fileSize": 80840,
+    "status": 1,
+    "language": "vi",
+    "authors": [
+      "Sodium",
+      "qnhouu"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "version": 21,
+    "internalName": "PhimDinhCao",
+    "url": "https://gitlab.iplusus.com/sodium/lunos/raw/branch/movie/PhimDinhCao.cs3",
+    "name": "PhimDinhCao"
+  },
+  {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=phimhdcss.com&sz=256",
+    "fileHash": "sha256-a035846ab9466b1dc9c775ef66d5a31425e0f9b1b9452bb320b270382ebc3a7c",
+    "apiVersion": 1,
+    "repositoryUrl": "https://gitlab.iplusus.com/sodium/lunos",
+    "fileSize": 161259,
+    "status": 1,
+    "language": "vi",
+    "authors": [
+      "Sodium",
+      "qnhouu"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime",
+      "AsianDrama"
+    ],
+    "version": 41,
+    "internalName": "PhimHDC",
+    "url": "https://gitlab.iplusus.com/sodium/lunos/raw/branch/movie/PhimHDC.cs3",
+    "name": "PhimHDC"
+  },
+  {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=https://phimngan.net&sz=256",
+    "fileHash": "sha256-3b6d7567eb29d911b18cf64fe0b1172414d8b63d252ddda327f4f0caaab0aedd",
+    "apiVersion": 1,
+    "repositoryUrl": "https://gitlab.iplusus.com/sodium/lunos",
+    "fileSize": 72899,
+    "status": 1,
+    "language": "vi",
+    "authors": [
+      "Sodium",
+      "qnhouu"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "AsianDrama"
+    ],
+    "version": 7,
+    "internalName": "PhimNgan",
+    "url": "https://gitlab.iplusus.com/sodium/lunos/raw/branch/movie/PhimNgan.cs3",
+    "name": "PhimNgan"
+  },
+  {
+    "iconUrl": "https://icons.duckduckgo.com/ip3/PhimSea.com.ico",
+    "fileHash": "sha256-b2f77c30a191bc8462a41b7858d671dda36be3f21061c7a3d2eac7bd17c231b3",
+    "apiVersion": 1,
+    "repositoryUrl": "https://gitlab.iplusus.com/sodium/lunos",
+    "fileSize": 69054,
+    "status": 1,
+    "language": "vi",
+    "authors": [
+      "Sodium",
+      "qnhouu"
+    ],
+    "tvTypes": [
+      "Movie",
+      "Anime",
+      "TvSeries"
+    ],
+    "version": 11,
+    "internalName": "PhimSea",
+    "url": "https://gitlab.iplusus.com/sodium/lunos/raw/branch/movie/PhimSea.cs3",
+    "name": "PhimSea"
+  },
+  {
+    "iconUrl": "https://icons.duckduckgo.com/ip3/ridomovies.su.ico",
+    "fileHash": "sha256-2a400772f1ca5868fcdc17f03603c0da837548c20219d2a3a0632372ec63e83c",
+    "apiVersion": 1,
+    "repositoryUrl": "https://gitlab.iplusus.com/sodium/lunos",
+    "fileSize": 116396,
+    "status": 1,
+    "language": "en",
+    "authors": [
+      "Sodium",
+      "qnhouu"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "version": 10,
+    "internalName": "RidoMovies",
+    "url": "https://gitlab.iplusus.com/sodium/lunos/raw/branch/movie/RidoMovies.cs3",
+    "name": "RidoMovies"
+  },
+  {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=https://rophim.bar&sz=256",
+    "fileHash": "sha256-8f14e41465d194ac12de18507fa5c8ce77fab906437ef83fdc4208405d8ed5a0",
+    "apiVersion": 1,
+    "repositoryUrl": "https://gitlab.iplusus.com/sodium/lunos",
+    "fileSize": 71243,
+    "status": 1,
+    "language": "vi",
+    "authors": [
+      "Sodium",
+      "qnhouu"
+    ],
+    "tvTypes": [
+      "TvSeries",
+      "Movie",
+      "Anime"
+    ],
+    "version": 11,
+    "internalName": "RoPhim",
+    "url": "https://gitlab.iplusus.com/sodium/lunos/raw/branch/movie/RoPhim.cs3",
+    "name": "RoPhim"
+  },
+  {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=https://www.rophim.at&sz=256",
+    "fileHash": "sha256-079e7e5fcba859e03e368ca3949e8c101f6127d9808f7f518503ef3c4cb113f5",
+    "apiVersion": 1,
+    "repositoryUrl": "https://gitlab.iplusus.com/sodium/lunos",
+    "fileSize": 74250,
+    "status": 1,
+    "language": "vi",
+    "authors": [
+      "Sodium",
+      "qnhouu"
+    ],
+    "tvTypes": [
+      "TvSeries",
+      "Movie",
+      "Anime"
+    ],
+    "version": 13,
+    "internalName": "RoPhimSoy",
+    "url": "https://gitlab.iplusus.com/sodium/lunos/raw/branch/movie/RoPhimSoy.cs3",
+    "name": "RoPhimSoy"
+  },
+  {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=https://www.shortflix.net&sz=256",
+    "fileHash": "sha256-360becccc5aedcd7161ba279a396688a5b496760470eda2711ce9f9422d9f6f8",
+    "apiVersion": 1,
+    "repositoryUrl": "https://gitlab.iplusus.com/sodium/lunos",
+    "fileSize": 60678,
+    "status": 1,
+    "language": "vi",
+    "authors": [
+      "Sodium",
+      "qnhouu"
+    ],
+    "tvTypes": [
+      "TvSeries",
+      "Movie"
+    ],
+    "version": 5,
+    "internalName": "ShortFlix",
+    "url": "https://gitlab.iplusus.com/sodium/lunos/raw/branch/movie/ShortFlix.cs3",
+    "name": "ShortFlix"
+  },
+  {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=https://www.sieutamphim.fun&sz=256",
+    "fileHash": "sha256-1fdc15eed0d92adf0a565dd12385a752e18bc2cee2746633cbbb06b58174e906",
+    "apiVersion": 1,
+    "repositoryUrl": "https://gitlab.iplusus.com/sodium/lunos",
+    "fileSize": 75495,
+    "status": 1,
+    "language": "vi",
+    "authors": [
+      "Sodium",
+      "qnhouu"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "AsianDrama",
+      "Cartoon"
+    ],
+    "version": 11,
+    "internalName": "Sieutamphim",
+    "url": "https://gitlab.iplusus.com/sodium/lunos/raw/branch/movie/Sieutamphim.cs3",
+    "name": "Sieutamphim"
+  },
+  {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=https://theshortfilmshow.com&sz=256",
+    "fileHash": "sha256-15b4b2bdf58c394ef7d9ed85396e4d837ffd2b6832dc57a102bc68b11369502c",
+    "apiVersion": 1,
+    "repositoryUrl": "https://gitlab.iplusus.com/sodium/lunos",
+    "fileSize": 60382,
+    "status": 1,
+    "language": "en",
+    "authors": [
+      "Sodium",
+      "qnhouu"
+    ],
+    "tvTypes": [
+      "Movie"
+    ],
+    "version": 5,
+    "internalName": "TheShortFilmShow",
+    "url": "https://gitlab.iplusus.com/sodium/lunos/raw/branch/movie/TheShortFilmShow.cs3",
+    "name": "TheShortFilmShow"
+  },
+  {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=https://topcartoons.tv&sz=256",
+    "fileHash": "sha256-08dc6e2b6df60749af8f3e24bd4160fff9a5b689fffe2cc16ec6cfeed075b08a",
+    "apiVersion": 1,
+    "repositoryUrl": "https://gitlab.iplusus.com/sodium/lunos",
+    "fileSize": 57328,
+    "status": 1,
+    "language": "en",
+    "authors": [
+      "Sodium",
+      "qnhouu"
+    ],
+    "tvTypes": [
+      "Cartoon",
+      "TvSeries",
+      "Movie"
+    ],
+    "version": 7,
+    "internalName": "TopCartoons",
+    "url": "https://gitlab.iplusus.com/sodium/lunos/raw/branch/movie/TopCartoons.cs3",
+    "name": "TopCartoons"
+  },
+  {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=https://truyenhh3d.com&sz=256",
+    "fileHash": "sha256-17202256a694fd7e7c67dd4547b49921f4985ff464229bb3fadfa01458fa5959",
+    "apiVersion": 1,
+    "repositoryUrl": "https://gitlab.iplusus.com/sodium/lunos",
+    "fileSize": 63501,
+    "status": 1,
+    "language": "vi",
+    "authors": [
+      "Sodium",
+      "qnhouu"
+    ],
+    "tvTypes": [
+      "Anime",
+      "Cartoon",
+      "Movie",
+      "TvSeries"
+    ],
+    "version": 5,
+    "internalName": "TruyenHH3D",
+    "url": "https://gitlab.iplusus.com/sodium/lunos/raw/branch/movie/TruyenHH3D.cs3",
+    "name": "TruyenHH3D"
+  },
+  {
+    "iconUrl": "https://tutien.com.vn/favicon.ico",
+    "fileHash": "sha256-e2ba06574cee9a15369fa9bc91a53bbacc736ec6c8e671d0dade84da42958cfa",
+    "apiVersion": 1,
+    "repositoryUrl": "https://gitlab.iplusus.com/sodium/lunos",
+    "fileSize": 60510,
+    "status": 1,
+    "language": "vi",
+    "authors": [
+      "Sodium",
+      "qnhouu"
+    ],
+    "tvTypes": [
+      "Anime",
+      "AnimeMovie",
+      "Cartoon",
+      "TvSeries"
+    ],
+    "version": 1,
+    "internalName": "TuTienTV",
+    "url": "https://gitlab.iplusus.com/sodium/lunos/raw/branch/movie/TuTienTV.cs3",
+    "name": "TuTienTV"
+  },
+  {
+    "iconUrl": "https://vicdn.cc/vicdn.png",
+    "fileHash": "sha256-f3e36aa858644ac40ec8a986e5767505ea93fb877fd51ba5a783b67c32ebbc1d",
+    "apiVersion": 1,
+    "repositoryUrl": "https://gitlab.iplusus.com/sodium/lunos",
+    "fileSize": 60344,
+    "status": 1,
+    "language": "vi",
+    "authors": [
+      "Sodium",
+      "qnhouu"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "AsianDrama"
+    ],
+    "version": 7,
+    "internalName": "ViCDN",
+    "url": "https://gitlab.iplusus.com/sodium/lunos/raw/branch/movie/ViCDN.cs3",
+    "name": "ViCDN"
+  },
+  {
+    "iconUrl": "https://icons.duckduckgo.com/ip3/vn2c.my.ico",
+    "fileHash": "sha256-06e996d3c8e8b165145ebb2ef7bf83a4bd9aceef1872eae24bb7db2085f351c0",
+    "apiVersion": 1,
+    "repositoryUrl": "https://gitlab.iplusus.com/sodium/lunos",
+    "fileSize": 70505,
+    "status": 1,
+    "language": "vi",
+    "authors": [
+      "Sodium",
+      "qnhouu"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "version": 10,
+    "internalName": "Vn2c",
+    "url": "https://gitlab.iplusus.com/sodium/lunos/raw/branch/movie/Vn2c.cs3",
+    "name": "Vn2c"
+  },
+  {
+    "iconUrl": "https://icons.duckduckgo.com/ip3/vsmov.com.ico",
+    "fileHash": "sha256-12ded9d513a342e5cec722d6518174d34a9e4681c80f0ebc93c24de8ea9ca188",
+    "apiVersion": 1,
+    "repositoryUrl": "https://gitlab.iplusus.com/sodium/lunos",
+    "fileSize": 76030,
+    "status": 1,
+    "language": "vi",
+    "authors": [
+      "Sodium",
+      "qnhouu"
+    ],
+    "tvTypes": [
+      "Movie",
+      "Anime",
+      "TvSeries"
+    ],
+    "version": 18,
+    "internalName": "VSMOV",
+    "url": "https://gitlab.iplusus.com/sodium/lunos/raw/branch/movie/VSMOV.cs3",
+    "name": "VSMOV"
+  },
+  {
+    "iconUrl": "https://gitlab.iplusus.com/sodium/lunos/raw/branch/asset/VuTruPhim.png",
+    "fileHash": "sha256-d6d3b66b8ee3c9f232b3edb9873e8f856e1523f72eb53ae76ccfa01a2d533c69",
+    "apiVersion": 1,
+    "repositoryUrl": "https://gitlab.iplusus.com/sodium/lunos",
+    "fileSize": 76879,
+    "status": 1,
+    "language": "vi",
+    "authors": [
+      "Sodium",
+      "qnhouu"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "version": 7,
+    "internalName": "VuTruPhim",
+    "url": "https://gitlab.iplusus.com/sodium/lunos/raw/branch/movie/VuTruPhim.cs3",
+    "name": "VuTruPhim"
+  },
+  {
+    "iconUrl": "https://xem20.net/storage/poster1/download.jpg",
+    "fileHash": "sha256-03c909899343e62b309b7353e6c24c45097850546ddb06bdfe85d927c00f3edd",
+    "apiVersion": 1,
+    "repositoryUrl": "https://gitlab.iplusus.com/sodium/lunos",
+    "fileSize": 109776,
+    "status": 1,
+    "language": "vi",
+    "authors": [
+      "Sodium",
+      "qnhouu"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "AsianDrama"
+    ],
+    "version": 30,
+    "internalName": "Xem20",
+    "url": "https://gitlab.iplusus.com/sodium/lunos/raw/branch/movie/Xem20.cs3",
+    "name": "Xem20"
+  },
+  {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=https://Yanhh3d.vip&sz=256",
+    "fileHash": "sha256-25119cad5b9834558ad4a03f1c33a3218310efea3249829610f81e2f33d3881a",
+    "apiVersion": 1,
+    "repositoryUrl": "https://gitlab.iplusus.com/sodium/lunos",
+    "fileSize": 83337,
+    "status": 1,
+    "language": "vi",
+    "authors": [
+      "Sodium",
+      "qnhouu"
+    ],
+    "tvTypes": [
+      "Cartoon"
+    ],
+    "version": 38,
+    "internalName": "Yanhh3d",
+    "url": "https://gitlab.iplusus.com/sodium/lunos/raw/branch/movie/Yanhh3d.cs3",
+    "name": "Yanhh3d"
+  },
+  {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=https://yini.tv&sz=256",
+    "fileHash": "sha256-157bf5dc70927eb76c1624fa311701e1b0dde01b980a0309dcb82c585512b3e0",
+    "apiVersion": 1,
+    "repositoryUrl": "https://gitlab.iplusus.com/sodium/lunos",
+    "fileSize": 66807,
+    "status": 1,
+    "language": "vi",
+    "authors": [
+      "Sodium",
+      "qnhouu"
+    ],
+    "tvTypes": [
+      "TvSeries",
+      "Movie"
+    ],
+    "version": 5,
+    "internalName": "YiniTV",
+    "url": "https://gitlab.iplusus.com/sodium/lunos/raw/branch/movie/YiniTV.cs3",
+    "name": "YiniTV"
+  },
+  {
+    "iconUrl": "https://yumei-anime.com/favicon.ico",
+    "fileHash": "sha256-a35d562187aaaa06c5f35ac01914157a5ec4458a286669e2b6d702be74129866",
+    "apiVersion": 1,
+    "repositoryUrl": "https://gitlab.iplusus.com/sodium/lunos",
+    "fileSize": 64436,
+    "status": 1,
+    "language": "vi",
+    "authors": [
+      "Sodium",
+      "qnhouu"
+    ],
+    "tvTypes": [
+      "AnimeMovie",
+      "Anime",
+      "OVA",
+      "Cartoon",
+      "TvSeries"
+    ],
+    "version": 5,
+    "internalName": "YumeiAnime",
+    "url": "https://gitlab.iplusus.com/sodium/lunos/raw/branch/movie/YumeiAnime.cs3",
+    "name": "YumeiAnime"
+  },
+  {
+    "iconUrl": "https://gitlab.iplusus.com/sodium/lunos/raw/branch/asset/Zophim.png",
+    "fileHash": "sha256-8cbe28fab123be785ad17d2d4628f76bcc087d737b172eadff918b0ee03bb25e",
+    "apiVersion": 1,
+    "repositoryUrl": "https://gitlab.iplusus.com/sodium/lunos",
+    "fileSize": 68391,
+    "status": 1,
+    "language": "vi",
+    "authors": [
+      "Sodium",
+      "qnhouu"
+    ],
+    "tvTypes": [
+      "Anime",
+      "AnimeMovie",
+      "Movie",
+      "TvSeries",
+      "AsianDrama"
+    ],
+    "version": 5,
+    "internalName": "Zophim",
+    "url": "https://gitlab.iplusus.com/sodium/lunos/raw/branch/movie/Zophim.cs3",
+    "name": "Zophim"
+  }
+]

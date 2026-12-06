@@ -1,0 +1,8 @@
+{
+  "name": "Qnhouu Movie",
+  "description": "https://t.me/qnhouu",
+  "manifestVersion": 1,
+  "pluginLists": [
+    "https://qnhouu-movie.github.io/plugins.json"
+  ]
+}
